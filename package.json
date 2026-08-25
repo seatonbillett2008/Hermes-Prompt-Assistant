@@ -1,0 +1,21 @@
+{
+  "name": "Hermes Prompt Assistant",
+  "description": "Handy-style outside-app helper for Hermes prompt spellcheck, autocomplete, and completions.",
+  "version": "0.1.0",
+  "author": "You",
+  "entry": "main.py",
+  "dependencies": [
+    "pystray",
+    "Pillow",
+    "spellchecker"
+  ],
+  "optional_dependencies": {
+    "ollama": "local model backend",
+    "pygetwindow": "optional window title inspection"
+  },
+  "notes": [
+    "MVP uses clipboard polling from Hermes composer.",
+    "Local Ollama endpoint defaults to http://localhost:11434/v1/chat/completions.",
+    "Edit config.json to change model/interval/providers."
+  ]
+}
